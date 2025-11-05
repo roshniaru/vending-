@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>payment page</title>
+    <link rel="stylesheet" href="payment.css">
+</head>
+<body>
+    </head>
+<body>
+  <div class="payment-box">
+    <h2>Payment Summary</h2>
+    <div class="summary">
+      <p><strong>Selected Product:</strong> <span id="productName">Coca-Cola</span></p>
+      <p><strong>Total Price:</strong> ₹<span id="totalPrice">40</span></p>
+    </div>
+
+    <label>Discount Code:</label>
+    <input type="text" id="discount" placeholder="Enter code (optional)" />
+
+    <label>Payment Method:</label>
+    <select id="method">
+      <option value="">Select Method</option>
+      <option value="cash">coin</option>
+      <option value="gpay">GPay</option>
+     
+    </select>
+
+    <button onclick="processPayment()">Pay Now</button>
+
+    <div class="success" id="successMsg"> Payment Successful! Product is being dispensed...</div>
+  </div>
+  <script src="payment.js"></script>
+</body>
+</html>
